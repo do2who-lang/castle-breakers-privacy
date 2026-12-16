@@ -6,7 +6,7 @@
     <title>Castle Breakers — Privacy Policy</title>
     <meta
       name="description"
-      content="Privacy policy for the Castle Breakers mobile game. The game collects no personal data."
+      content="Privacy policy for Castle Breakers: optional feedback you send us, Firebase usage analytics, and no advertising."
     />
     <link
       rel="icon"
@@ -153,9 +153,9 @@
       }
 
       .summary li::before {
-        content: "✓";
+        content: "•";
         position: absolute;
-        left: 0;
+        left: 3px;
         top: -1px;
         color: var(--green);
         font-weight: 700;
@@ -217,94 +217,257 @@
         <h1>Privacy Policy</h1>
         <p class="subtitle">
           Android package <code>com.ssimran.castlebreakers</code> &middot;
-          Effective December 14, 2026
+          Effective December 16, 2026
         </p>
       </header>
 
       <section class="card summary">
         <h2>The short version</h2>
         <ul>
-          <li>We do not collect, sell, or share any personal data.</li>
           <li>
-            Your game progress and settings are stored only on your own device.
+            The game itself has no accounts and no ads. Your campaign progress,
+            upgrades, and settings are saved on your device.
           </li>
           <li>
-            No accounts, no advertising, no analytics, and no third-party
-            tracking SDKs.
+            If you use <strong>Send feedback</strong> in Settings, we receive
+            your message, its topic, the optional email address you enter, and
+            basic app and game-progress details. Feedback is stored on our
+            Firebase servers so the developer can read and act on it.
           </li>
           <li>
-            Uninstalling the game or clearing its data removes everything it
-            stored.
+            We use <strong>Google Analytics for Firebase</strong> to understand
+            how the game is used &mdash; for example, which screens and stages
+            are played and how battles end. Analytics also receives app,
+            device, and usage information, including a Firebase installation ID
+            and approximate location derived from your IP address.
+          </li>
+          <li>
+            We do not sell your data, show ads, or use advertising identifiers
+            or ad-personalization signals.
+          </li>
+          <li>
+            Google Firebase processes data on our behalf. Uninstalling the game
+            clears local data and stops future collection from that device, but
+            it does not erase feedback or analytics data already sent. Email us
+            to request deletion.
           </li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>1. Information we do not collect</h2>
+        <h2>1. Feedback you choose to send us</h2>
         <p>
-          Castle Breakers does not ask for, and does not have access to, any of
-          the following:
+          In Settings, the <strong>Send feedback</strong> form lets you send us
+          a bug report, an idea, or another comment. Sending feedback is
+          optional; you can play the entire game without ever opening the
+          form. If you do send it, the app transmits the following to our
+          Cloud Firestore database:
         </p>
         <ul>
           <li>
-            Names, email addresses, phone numbers, or other contact details
+            <strong>Feedback topic</strong> &mdash; Bug, Idea, or Other.
           </li>
-          <li>Accounts, passwords, or sign-in information</li>
-          <li>Precise or approximate location</li>
-          <li>Contacts, photos, videos, files, or calendar data</li>
-          <li>Camera or microphone input</li>
           <li>
-            Advertising identifiers, device fingerprints, or usage analytics
+            <strong>Your message</strong> &mdash; the text you write (3 to
+            1,200 characters).
           </li>
-          <li>Health, financial, or payment information</li>
+          <li>
+            <strong>Email address</strong> &mdash; only if you choose to type
+            one, so we can reply. It is optional and you can send feedback
+            without it.
+          </li>
+          <li>
+            <strong>App details</strong> &mdash; the platform (Android, iOS, or
+            web) and the app version.
+          </li>
+          <li>
+            <strong>Game-progress context</strong> &mdash; your commander level
+            and how far you have unlocked in the campaign when you send the
+            feedback.
+          </li>
+          <li>
+            <strong>Submission details</strong> &mdash; a server timestamp and
+            an internal status label used to track whether the feedback is new.
+          </li>
         </ul>
         <p>
-          The game has no sign-up, no login, no user profiles, and no way for
-          you to submit personal information to us from inside the app.
+          If you type names, contact details, or other personal information
+          into the message box, that information is sent with your message.
+          Please do not include passwords, payment details, or other sensitive
+          information in feedback. We use your feedback and optional email
+          only to investigate issues, consider ideas, reply to you if needed,
+          and improve the game.
+        </p>
+        <p>
+          The app also logs an analytics event when you submit feedback, but
+          that event records only the topic and the message length &mdash; not
+          the message itself and not your email address.
         </p>
       </section>
 
       <section class="card">
-        <h2>2. Data stored on your device</h2>
+        <h2>2. Analytics and usage information</h2>
         <p>
-          To let you resume where you left off, the game saves a small amount of
-          gameplay data locally on your device using the platform's local
-          storage (Android app storage; browser local storage in the web build):
+          We use <strong>Google Analytics for Firebase</strong> (Firebase
+          Analytics, built on Google Analytics) to understand how players use
+          Castle Breakers and to make the game better. This collection is
+          automatic when you use the app; it does not require an account.
+        </p>
+        <p><strong>Gameplay and app activity we log:</strong></p>
+        <ul>
+          <li>App launches and screens opened (home, play, forge, versus).</li>
+          <li>
+            Settings, feedback-form, and privacy-policy interactions, such as
+            opening those screens or submitting feedback.
+          </li>
+          <li>
+            Stage and battle activity &mdash; starting, retrying, or finishing
+            a campaign or versus battle, including stage or arena details,
+            win/loss, stars, turns, round limits, and outcome reason.
+          </li>
+          <li>
+            Versus setup choices such as arena, weather, castle size, gate
+            preset, and wind, and forge activity such as upgrades bought with
+            in-game coins.
+          </li>
+        </ul>
+        <p>
+          These events describe gameplay and app usage. They do not include the
+          contents of your feedback messages or your email address.
+        </p>
+        <p>
+          <strong>Information collected automatically by the SDK:</strong>
         </p>
         <ul>
-          <li>Campaign progress, unlocked islands, and level results</li>
+          <li>
+            A Firebase installation / app-instance identifier and other
+            app-instance data used to distinguish sessions and estimate
+            audience metrics.
+          </li>
+          <li>
+            Device and app information such as device model, operating system,
+            app version, language, and general platform or browser details.
+          </li>
+          <li>
+            Approximate location inferred from your IP address (for example,
+            city or country level). The game does not request GPS or precise
+            location permission.
+          </li>
+          <li>
+            In the web build, Firebase Analytics may store a client identifier
+            in first-party cookies or browser storage.
+          </li>
+        </ul>
+        <p>
+          We configure both the native and web SDKs to disable advertising
+          features. We do not collect the Android Advertising ID, Android ID
+          (SSAID), iOS IDFV or IDFA, or advertising-interaction data, and we do
+          not enable Google signals, ad storage, ad user data, or ad
+          personalization. The analytics identifier is used for app measurement
+          only, not to show ads or build advertising profiles.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>3. Data kept on your device</h2>
+        <p>
+          To let you resume where you left off, Castle Breakers stores a small
+          amount of data locally using the platform's app storage (browser
+          local storage in the web build):
+        </p>
+        <ul>
+          <li>Campaign progress, unlocked islands, stars, and level results</li>
           <li>Commander rank, upgrades, and in-game coin balances</li>
           <li>Settings such as sound, music, haptics, and wind effects</li>
         </ul>
         <p>
-          This information never leaves your device. It is not transmitted to
-          us, to Expo, or to any other party, and we cannot see it. It is
-          deleted when you uninstall the app or clear its data from your
-          device's settings.
+          This save data stays on your device and is not uploaded by the game.
+          We cannot see it, and it is removed when you uninstall the app or
+          clear its data. Analytics events can describe gameplay actions (for
+          example, finishing a stage), but they do not transfer your full save
+          file. Firebase may also keep an installation identifier in app
+          storage so it can recognize the app instance.
         </p>
       </section>
 
       <section class="card">
-        <h2>3. Network activity and third parties</h2>
+        <h2>4. How we use information and who receives it</h2>
+        <p>We use the information described above to:</p>
+        <ul>
+          <li>Read, investigate, and respond to the feedback you send us.</li>
+          <li>
+            Understand how players use the game, spot bugs or difficulty
+            problems, and improve gameplay and features.
+          </li>
+          <li>
+            Protect the security and integrity of the game and our services,
+            and comply with applicable law.
+          </li>
+        </ul>
         <p>
-          The game is fully playable offline and does not send data to a server
-          of ours. It contains no advertising networks, analytics, crash
-          reporting, social, or cloud-save SDKs.
+          <strong>We do not sell your personal information</strong>, and we do
+          not use it for advertising or share it with data brokers. We do not
+          run ads in Castle Breakers.
         </p>
         <p>
-          Castle Breakers is built with the open-source Expo and React Native
-          frameworks, which run locally on your device. The installed app does
-          not include over-the-air update, analytics, or advertising services.
+          We rely on service providers to operate these features. Google
+          (through Firebase and Google Analytics) hosts Cloud Firestore and
+          processes the feedback and analytics data described above on our
+          behalf. Google processes data as a service provider under its
+          Firebase and Google Cloud terms, and its systems may process and
+          store data in countries other than yours, including the United
+          States. We configure Analytics so that data is not used for
+          personalized advertising.
         </p>
         <p>
-          The copy you download from Google Play is delivered by Google Play
-          itself; Google handles that download and your Play account under its
-          own privacy policy.
+          This privacy policy webpage is hosted by GitHub Pages, and GitHub may
+          log standard web-request information such as IP addresses when you
+          visit it. That is separate from the game's data collection.
+        </p>
+        <p>
+          We may also disclose information if required by law, or to protect
+          the rights, safety, and security of the game, our players, or us.
         </p>
       </section>
 
       <section class="card">
-        <h2>4. Device features the game uses</h2>
+        <h2>5. How long we keep information</h2>
+        <ul>
+          <li>
+            <strong>Feedback</strong> is kept until it has been reviewed and is
+            no longer needed to investigate the issue or consider the idea, and
+            then deleted. We may keep it longer if necessary to resolve a
+            dispute or comply with the law.
+          </li>
+          <li>
+            <strong>Analytics data</strong> is retained for the retention
+            period configured in our Google Analytics for Firebase property and
+            is then deleted or aggregated in accordance with Google Analytics
+            retention rules. We do not maintain separate long-term player
+            profiles.
+          </li>
+          <li>
+            <strong>Local game data</strong> remains on your device until you
+            uninstall the app or clear its data.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Security</h2>
+        <p>
+          Feedback is sent to Firebase over an encrypted HTTPS connection, and
+          Google protects data stored in Firebase and Google Analytics using
+          its security measures. Our Firestore security rules allow the app to
+          create new feedback only; reading, editing, and deleting feedback is
+          restricted to the developer. No method of transmission or storage is
+          completely secure, but we take reasonable steps to protect your
+          information.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Device features the game uses</h2>
         <table>
           <tbody>
             <tr>
@@ -323,71 +486,152 @@
             </tr>
             <tr>
               <th>Local storage</th>
-              <td>Keeps your progress and preferences between sessions.</td>
+              <td>
+                Keeps your progress, preferences, and SDK identifiers between
+                sessions.
+              </td>
+            </tr>
+            <tr>
+              <th>Network access</th>
+              <td>
+                Sends optional feedback and analytics events to Firebase. You
+                can play the core game offline.
+              </td>
             </tr>
           </tbody>
         </table>
         <p style="margin-top: 14px">
-          The game does not request access to location, camera, microphone,
-          contacts, or your files.
+          The game does not ask for permission to use your precise location,
+          camera, microphone, contacts, or health data, and it has no login or
+          social features. Approximate location in analytics is inferred from
+          your IP address by Google, not read from your device's GPS.
         </p>
       </section>
 
       <section class="card">
-        <h2>5. Children's privacy</h2>
-        <p>
-          Castle Breakers is a general-audience game and is not directed to
-          children under 13. Because the game collects no personal information
-          from anyone, it does not knowingly collect personal information from
-          children. If you believe a child has provided personal information to
-          us, please contact us and we will address it.
-        </p>
-      </section>
-
-      <section class="card">
-        <h2>6. Your choices and deleting your data</h2>
-        <p>
-          Because all data is stored locally and never transmitted, you stay in
-          full control of it:
-        </p>
+        <h2>8. Your choices and deleting your data</h2>
         <ul>
           <li>
-            <strong>Delete everything:</strong> uninstall the game, or clear its
-            data in Android Settings &rarr; Apps &rarr; Castle Breakers &rarr;
-            Storage &rarr; Clear data.
+            <strong>Choose whether to send feedback:</strong> feedback and the
+            email field are optional. Send feedback without an email address if
+            you prefer not to share one.
           </li>
           <li>
-            <strong>Reset progress only:</strong> use the game's in-app reset
-            option to clear saved progress and restore default settings.
+            <strong>Local data:</strong> uninstall the game, or clear its data
+            in Android Settings &rarr; Apps &rarr; Castle Breakers &rarr;
+            Storage &rarr; Clear data. In the web build, clear the site's
+            storage/cookies in your browser. You can also reset progress from
+            the game's reset option.
+          </li>
+          <li>
+            <strong>Feedback deletion:</strong> email
+            <a href="mailto:do2who@gmail.com">do2who@gmail.com</a> to ask us to
+            delete feedback you submitted. Include the email address you used
+            (if any), approximate date, topic, and enough detail about the
+            message so we can find it. Without an email or identifying details,
+            we may not be able to locate your entry.
+          </li>
+          <li>
+            <strong>Analytics:</strong> analytics collection is automatic and
+            there is currently no in-app analytics opt-out. Uninstalling stops
+            future collection from your device, but it does not delete data
+            already received. You can email us to request deletion of analytics
+            data associated with your app-instance identifier; because that
+            identifier is pseudonymous, we may not be able to identify your
+            data without it.
           </li>
         </ul>
         <p>
-          There is no server-side copy of your data, so once it is removed from
-          your device it is gone.
+          Depending on where you live, you may also have rights to access,
+          correct, or object to processing of your personal information. You
+          can contact us using the email address above to make a request. We
+          will respond within the time required by applicable law.
         </p>
       </section>
 
       <section class="card">
-        <h2>7. Google Play Data safety summary</h2>
+        <h2>9. Children's privacy</h2>
+        <p>
+          Castle Breakers is a general-audience game and is not directed to
+          children under 13. We do not knowingly collect personal information
+          from children under 13. Because feedback can include an email address
+          or personal details, and analytics collects app-instance and usage
+          data, we encourage parents and guardians to supervise children's use
+          of the game and to tell children not to send personal information.
+          If you believe a child under 13 has provided personal information to
+          us, please contact us and we will delete it.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>10. Google Play Data safety summary</h2>
+        <p>
+          This is a plain-language summary of the practices described above for
+          the Android app. The Play Console Data safety section is the official
+          disclosure.
+        </p>
         <table>
           <tbody>
             <tr>
-              <th>Data collected</th>
+              <th>Personal info &mdash; Email address</th>
+              <td>
+                Optional; only if you enter it in feedback. Used to respond to
+                you and investigate your feedback. Not shared for ads.
+              </td>
+            </tr>
+            <tr>
+              <th>App activity &mdash; Other user-generated content</th>
+              <td>
+                Feedback messages you choose to send. Used for app functionality
+                and to improve the game. Not shared for ads.
+              </td>
+            </tr>
+            <tr>
+              <th>App activity &mdash; App interactions and other actions</th>
+              <td>
+                Gameplay, screens, and feature-usage events described in
+                Section 2. Automatic. Used for analytics and app functionality.
+              </td>
+            </tr>
+            <tr>
+              <th>Location &mdash; Approximate location</th>
+              <td>
+                Rough location inferred from IP address by Firebase Analytics,
+                not GPS. Used for analytics. Not shared for ads.
+              </td>
+            </tr>
+            <tr>
+              <th>Device or other IDs</th>
+              <td>
+                Firebase installation / app-instance identifier. Automatic.
+                Advertising identifiers are disabled and not collected.
+              </td>
+            </tr>
+            <tr>
+              <th>Data sold</th>
+              <td>Never</td>
+            </tr>
+            <tr>
+              <th>Shared for third parties' own purposes</th>
+              <td>
+                None. Google Firebase processes data only on our behalf as a
+                service provider.
+              </td>
+            </tr>
+            <tr>
+              <th>Data used for advertising</th>
               <td>None</td>
             </tr>
             <tr>
-              <th>Data shared with third parties</th>
-              <td>None</td>
-            </tr>
-            <tr>
-              <th>Data transmitted off your device</th>
-              <td>None</td>
+              <th>Encryption in transit</th>
+              <td>Yes, HTTPS/TLS</td>
             </tr>
             <tr>
               <th>Data deletion</th>
               <td>
-                All data is local and is removed by uninstalling the app or
-                clearing its data
+                Delete local data by uninstalling or clearing app data. Request
+                deletion of feedback or analytics data by emailing
+                <a href="mailto:do2who@gmail.com">do2who@gmail.com</a>.
               </td>
             </tr>
           </tbody>
@@ -395,20 +639,19 @@
       </section>
 
       <section class="card">
-        <h2>8. Changes to this policy</h2>
+        <h2>11. Changes to this policy</h2>
         <p>
-          If a future version of the game adds features that change how data is
-          handled &mdash; for example online play, leaderboards, or advertising
-          &mdash; this policy will be updated before that version is released,
-          and the effective date above will change. Please review this page
-          occasionally.
+          If a future version of the game changes how data is handled, we will
+          update this policy before that version is released and revise the
+          effective date above. Please review this page occasionally.
         </p>
       </section>
 
       <section class="card">
-        <h2>9. Contact</h2>
+        <h2>12. Contact</h2>
         <p>
-          Questions about this policy or the game's privacy practices? Email
+          Questions about this policy, this game's privacy practices, or your
+          data? Email
           <a href="mailto:do2who@gmail.com">do2who@gmail.com</a>.
         </p>
       </section>
@@ -416,7 +659,7 @@
       <footer>
         <p>
           Castle Breakers &middot; <code>com.ssimran.castlebreakers</code>
-          &middot; Last updated December 14, 2026
+          &middot; Last updated December 16, 2026
         </p>
       </footer>
     </main>
